@@ -39,5 +39,6 @@ Desenvolvimento de sistemas web e modelagem de banco de dados Oracle
 
 ## Contato
 
+- Currículo: [PDF](curriculo/Leonardo_Garconi_Desenvolvedor_Backend_Java.pdf)
 - LinkedIn: [linkedin.com/in/leonardogarconi](https://www.linkedin.com/in/leonardogarconi)
 - E-mail: leonardorochagarconi@gmail.com
